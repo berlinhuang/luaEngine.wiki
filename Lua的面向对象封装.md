@@ -9,5 +9,13 @@
   - LuaTinker
 - 其中我觉得最能体现lua 精简精髓的应该是luatinker，原因无他，就一个.h和cpp文件。 不像其他的有借助boost这种庞大的库来实现一个对原本袖珍的lua库进行扩展的
 
+- 从下面列举的一一对应来看看lua是如何一步步向C++的类迈进的：
+- C++  LUA
+- Class Table
+- this lightuserdata
+- Member data   metatable 
+- Member function metatable
+- Virtual Member function  metatable
+
 
 
